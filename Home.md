@@ -3,7 +3,7 @@
 A custom web component that can be used in web applications or websites. It provides a carousel window container that can contain an image, a title and an introduction text message.
 [![Published on webcomponents.org](https://img.shields.io/badge/webcomponents.org-published-blue.svg)](https://www.webcomponents.org/element/pd-carousel)
 
-[Demo page (soon)](https://github.com/petergd/pd-carousel/wiki)
+[Demo page](https://jsfiddle.net/pdarmis/5c8zgdh4/)
 
 ## Getting Started
 
